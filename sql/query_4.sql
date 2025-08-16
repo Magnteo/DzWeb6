@@ -1,0 +1,1 @@
+SELECT AVG(grades) AS avg_grade FROM grades;
